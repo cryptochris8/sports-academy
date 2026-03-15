@@ -1,3 +1,5 @@
+import { TeacherResources } from './components/TeacherResources'
+
 function App() {
   return (
     <div className="relative">
@@ -9,6 +11,7 @@ function App() {
       <HowItWorks />
       <Education />
       <ForParents />
+      <TeacherResources />
       <CallToAction />
       <Footer />
     </div>
@@ -65,6 +68,7 @@ function Nav() {
           <a href="#how-it-works" className="hover:text-yellow-300 transition-colors">How It Works</a>
           <a href="#education" className="hover:text-yellow-300 transition-colors">Education</a>
           <a href="#parents" className="hover:text-yellow-300 transition-colors">For Parents</a>
+          <a href="#teachers" className="hover:text-yellow-300 transition-colors">Teachers</a>
         </div>
         <a href="#play" className="glow-btn !py-2 !px-5 !text-sm">
           Play Now
@@ -473,6 +477,7 @@ function Footer() {
             <a href="#how-it-works" className="block text-white/60 hover:text-white transition-colors">How It Works</a>
             <a href="#education" className="block text-white/60 hover:text-white transition-colors">Education</a>
             <a href="#parents" className="block text-white/60 hover:text-white transition-colors">For Parents</a>
+            <a href="#teachers" className="block text-white/60 hover:text-white transition-colors">For Teachers</a>
           </div>
         </div>
 

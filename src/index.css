@@ -155,3 +155,33 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.3);
 }
+
+/* Download button — small inline */
+.download-btn-small {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.download-btn-small:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Print-only portal */
+@media print {
+  @page { size: letter; margin: 0.75in; }
+  body > *:not(#print-portal) { display: none !important; }
+  #print-portal { display: block !important; }
+  body { font-family: Georgia, serif; color: #000; background: #fff; }
+  .question-block { break-inside: avoid; }
+  .answer-key { page-break-before: always; }
+}
+@media screen {
+  .print-only { display: none !important; }
+}
